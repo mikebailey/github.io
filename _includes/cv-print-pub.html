@@ -1,0 +1,13 @@
+{%- comment -%}
+  One publication entry for the print CV (_layouts/cv-print.html).
+  Expects `post` to be an item from the _publications/ collection.
+  Plain citation only: no abstract, press, or data links, which belong on
+  the web /publications/ page.
+{%- endcomment -%}
+<span class="cv-pub-title">
+  {%- if post.paperurl -%}<a href="{{ post.paperurl }}">{{ post.title }}</a>{%- else -%}{{ post.title }}{%- endif -%}
+</span><br>
+<span class="cv-pub-meta">
+  {%- if post.authors -%}with {{ post.authors }}{%- endif -%}
+  {%- if post.venue -%}{%- if post.authors %}. {% endif -%}<em>{{ post.venue }}</em>{%- endif -%}
+</span>

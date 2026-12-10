@@ -90,6 +90,13 @@ Notes:
 - The print pages are `sitemap: false` and `noindex`; they exist only as PDF
   sources and aren't linked from the nav.
 - Structure follows the JSON Resume schema. Empty sections aren't rendered.
+- **Publications are the exception to cv.yml.** They come from the
+  `_publications/` collection, the same files behind `/publications/`
+  (`cv.yml`'s `publications: []` is unused). The web CV shows only papers
+  with `selected: true`; the full CV PDF lists every paper, split by
+  `category` (`published` / `working`), newest first, via
+  `_includes/cv-print-pub.html`. The resume has no publications. After
+  adding or editing a paper, regenerate the PDFs too.
 
 Historical note: this replaced `scripts/cv_markdown_to_json.py` +
 `update_cv_json.sh`, which generated `_data/cv.json` by parsing a markdown CV in
