@@ -1,12 +1,12 @@
 ---
 title: "The Social Integration of International Migrants: Evidence from the Networks of Syrians in Germany"
 collection: publications
-category: working
+category: published
 permalink: /publication/2026-migrants-syrians-germany
 date: 2026-04-01
 authors: "Drew Johnston, Martin Koenen, Theresa Kuchler, Dominic Russel, and Johannes Stroebel"
-venue: "Forthcoming, Journal of Political Economy, 134(4), 1159–1209, 2026"
-paperurl: "https://doi.org/10.1086/730321"
+venue: "Journal of Political Economy, 134(4), 1159–1209, 2026"
+paperurl: "https://doi.org/10.1086/739335"
 description: "Facebook friendship data on the social integration of Syrian migrants in Germany, establishing five findings on place effects, institutions, and integration courses."
 links:
   - label: "Data"

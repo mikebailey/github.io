@@ -6,7 +6,7 @@ permalink: /publication/2022-peer-effects-product-adoption
 date: 2022-07-01
 authors: "Drew Johnston, Theresa Kuchler, Johannes Stroebel, and Arlene Wong"
 venue: "American Economic Journal: Applied Economics, 14(3), 488–526, 2022"
-paperurl: "https://doi.org/10.1257/app.20210226"
+paperurl: "https://doi.org/10.1257/app.20200367"
 description: "Using random phone losses to identify peer effects in cell-phone demand: a friend's new phone strongly and persistently shifts an individual's own brand demand."
 links:
   - label: "Appendix"

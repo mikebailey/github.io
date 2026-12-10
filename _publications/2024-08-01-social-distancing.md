@@ -6,7 +6,7 @@ permalink: /publication/2024-social-networks-beliefs-covid
 date: 2024-08-01
 authors: "Drew Johnston, Martin Koenen, Theresa Kuchler, Dominic Russel, and Johannes Stroebel"
 venue: "Journal of Political Economy Microeconomics, 2(3), 463–494, 2024"
-paperurl: "https://doi.org/10.1086/728970"
+paperurl: "https://doi.org/10.1086/729533"
 description: "Friends in worse COVID-19 outbreak areas led individuals to reduce mobility more, working in part through beliefs about social distancing."
 links:
   - label: "Data"

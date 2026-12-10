@@ -7,7 +7,7 @@ selected: true
 date: 2012-04-16
 authors: "Ayman Farahat"
 venue: "Proceedings of the 21st International Conference on World Wide Web (WWW '12), 111–120, 2012"
-paperurl: "https://doi.org/10.1145/2187836.2187841"
+paperurl: "https://doi.org/10.1145/2187836.2187852"
 description: "A difference-in-differences approach that separates selection bias from the true treatment effect of targeted online advertising."
 featured: true
 featured_order: 6
