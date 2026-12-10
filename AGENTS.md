@@ -93,7 +93,7 @@ Notes:
 - **Publications are the exception to cv.yml.** They come from the
   `_publications/` collection, the same files behind `/publications/`
   (`cv.yml`'s `publications: []` is unused). The web CV shows only papers
-  with `selected: true`; the full CV PDF lists every paper, split by
+  with `selected: true`; the full CV PDF lists every paper, published first (no subheading), then a "Working Papers" subheading, split by
   `category` (`published` / `working`), newest first, via
   `_includes/cv-print-pub.html`. The resume has no publications. After
   adding or editing a paper, regenerate the PDFs too.
