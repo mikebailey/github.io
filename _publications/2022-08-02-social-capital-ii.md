@@ -4,6 +4,7 @@ collection: publications
 category: published
 permalink: /publication/2022-social-capital-ii
 selected: true
+resume: true
 date: 2022-08-02
 authors: "Raj Chetty, Matthew O. Jackson, Theresa Kuchler, Johannes Stroebel, and the Opportunity Insights & Meta team"
 venue: "Nature, 608(7921), 122–134, 2022"

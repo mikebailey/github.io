@@ -93,10 +93,12 @@ Notes:
 - **Publications are the exception to cv.yml.** They come from the
   `_publications/` collection, the same files behind `/publications/`
   (`cv.yml`'s `publications: []` is unused). The web CV shows only papers
-  with `selected: true`; the full CV PDF lists every paper, published first (no subheading), then a "Working Papers" subheading, split by
-  `category` (`published` / `working`), newest first, via
-  `_includes/cv-print-pub.html`. The resume has no publications. After
-  adding or editing a paper, regenerate the PDFs too.
+  with `selected: true`. The full CV PDF lists every paper, newest first:
+  `category: published` papers directly under the section heading, then a
+  "Working Papers" subheading. The resume lists only papers flagged
+  `resume: true` (the same convention as work entries). Both use
+  `_includes/cv-print-pub.html`. After adding or editing a paper,
+  regenerate the PDFs too.
 
 Historical note: this replaced `scripts/cv_markdown_to_json.py` +
 `update_cv_json.sh`, which generated `_data/cv.json` by parsing a markdown CV in

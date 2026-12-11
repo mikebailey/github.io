@@ -203,10 +203,23 @@
     Publications come from the _publications/ collection (the same files
     behind /publications/), not from cv.yml. The full CV lists every paper,
     newest first: published work directly under the section heading, then
-    a "Working Papers" subheading. The resume skips this section.
+    a "Working Papers" subheading. The resume lists only papers flagged
+    `resume: true` in their front matter, under "Selected Publications".
   {%- endcomment -%}
-  {%- if page.variant != "resume" and site.publications.size > 0 %}
   {%- assign pubs_sorted = site.publications | sort: "date" | reverse -%}
+  {%- if page.variant == "resume" %}
+  {%- assign pubs_resume = pubs_sorted | where: "resume", true -%}
+  {%- if pubs_resume.size > 0 %}
+  <section class="cv-section">
+    <h2>Selected Publications</h2>
+    <ol class="cv-pubs">
+      {%- for post in pubs_resume %}
+      <li>{% include cv-print-pub.html %}</li>
+      {%- endfor %}
+    </ol>
+  </section>
+  {%- endif %}
+  {%- elsif site.publications.size > 0 %}
   {%- assign pubs_published = pubs_sorted | where: "category", "published" -%}
   {%- assign pubs_working = pubs_sorted | where: "category", "working" -%}
   <section class="cv-section">
