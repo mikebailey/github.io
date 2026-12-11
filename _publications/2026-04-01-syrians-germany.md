@@ -3,6 +3,7 @@ title: "The Social Integration of International Migrants: Evidence from the Netw
 collection: publications
 category: published
 permalink: /publication/2026-migrants-syrians-germany
+selected: true
 date: 2026-04-01
 authors: "Drew Johnston, Martin Koenen, Theresa Kuchler, Dominic Russel, and Johannes Stroebel"
 venue: "Journal of Political Economy, 134(4), 1159–1209, 2026"
